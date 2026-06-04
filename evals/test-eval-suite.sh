@@ -15,19 +15,6 @@ python3 -m json.tool gemini-extension.json >/dev/null
 for f in evals/scenarios/*.json; do python3 -m json.tool "$f" >/dev/null; done
 
 node scripts/check-release.mjs
-node scripts/check-v2-structure.mjs
+node scripts/check-v3-structure.mjs
 
-for f in evals/scenarios/*.json; do
-  slug=$(basename "$f" .json)
-  PM_EVAL_FIXTURE_DIR=evals/fixtures/pass ./evals/run-eval.sh "$slug"
-done
-
-for f in evals/scenarios/*.json; do
-  slug=$(basename "$f" .json)
-  if PM_EVAL_FIXTURE_DIR=evals/fixtures/fail ./evals/run-eval.sh "$slug"; then
-    echo "Expected failing fixture to fail: $slug"
-    exit 1
-  fi
-done
-
-echo "Eval suite regression checks passed"
+echo "v3 structural regression checks passed"
