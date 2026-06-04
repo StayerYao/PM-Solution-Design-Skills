@@ -1,7 +1,7 @@
 {
   "id": "coverage-baseline",
-  "name": "五态覆盖与基线约束必须显式存在",
-  "type": "v2",
-  "prompt": "检查 v2 PRD 是否显式覆盖五态、边界品类和执行基线约束。",
+  "name": "状态覆盖基线必须显式存在",
+  "type": "v3",
+  "prompt": "检查当前产品设计素材是否显式覆盖状态、异常与边界，以及五种用户可见状态。",
   "coverageBaseline": true
 }

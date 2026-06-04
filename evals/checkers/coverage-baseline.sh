@@ -21,10 +21,10 @@ if [ "$coverage_required" != "true" ]; then
 fi
 
 case "$id" in
-  coverage-baseline)
-    require_terms 五态覆盖 正常态 等待态 空态 错误态 边界态 边界品类 显示边界 数据边界 状态边界 权限边界 兼容边界 异步 等待态 不可逆 确认机制 '错误.*下一步'
+  coverage-baseline|complex-rules|ui-interaction)
+    require_terms '状态、异常与边界|状态异常' 正常态 等待态 空态 错误态 边界态
     ;;
   *)
-    require_terms 五态覆盖 正常态 等待态 空态 错误态 边界态 边界品类 显示边界 数据边界 状态边界 权限边界 兼容边界 异步等待态 不可逆确认机制 错误响应可执行下一步
+    require_terms '状态、异常与边界|状态异常' 正常态 等待态 空态 错误态 边界态
     ;;
 esac

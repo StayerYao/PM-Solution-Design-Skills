@@ -1,7 +1,7 @@
 {
   "id": "ui-interaction",
-  "name": "界面需求必须覆盖交互响应",
-  "type": "v2",
-  "prompt": "做一个后台批量导入页面 PRD，需要说明用户操作。",
+  "name": "界面需求必须覆盖页面与交互响应",
+  "type": "v3",
+  "prompt": "做一个后台批量导入页面的产品设计素材，需要说明用户流程、页面与交互以及状态反馈。",
   "coverageBaseline": true
 }
