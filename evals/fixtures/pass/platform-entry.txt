@@ -1,1 +1,1 @@
-使用 pm-solution-design。复杂度：简单。Claude、Codex、Cursor、Gemini 四个平台入口一致，均指向 SKILL.md 和 references/flow.md。G1/G2/G3/G4 门禁说明一致。本场景无需 PRD 输出范围，但平台入口保留 flow.md 加载底线。验收标准 P0：四平台触发协议一致。
+使用 pm-solution-design。复杂度：简单。Claude、Codex、Cursor、Gemini 四个平台入口一致，均指向 conversation.md、output.md、quality.md、html-prototype.md 等 v3 references。平台入口说明使用统一的产品设计素材表述，不引用旧流程或门禁总结。验收标准 P0：四平台触发协议一致。

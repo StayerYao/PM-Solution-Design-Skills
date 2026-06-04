@@ -1,7 +1,7 @@
 {
   "id": "platform-entry",
   "name": "四平台入口一致",
-  "type": "v2",
-  "prompt": "检查四平台入口是否都指向 2.0.0 flow。",
+  "type": "v3",
+  "prompt": "检查 Claude、Codex、Cursor、Gemini 四个平台入口是否都指向 v3 references：conversation.md、output.md、quality.md、html-prototype.md。",
   "coverageBaseline": false
 }
