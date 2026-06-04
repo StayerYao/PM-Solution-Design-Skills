@@ -17,4 +17,17 @@ for f in evals/scenarios/*.json; do python3 -m json.tool "$f" >/dev/null; done
 node scripts/check-release.mjs
 node scripts/check-v3-structure.mjs
 
-echo "v3 structural regression checks passed"
+for f in evals/scenarios/*.json; do
+  slug=$(basename "$f" .json)
+  PM_EVAL_FIXTURE_DIR=evals/fixtures/pass ./evals/run-eval.sh "$slug"
+done
+
+for f in evals/scenarios/*.json; do
+  slug=$(basename "$f" .json)
+  if PM_EVAL_FIXTURE_DIR=evals/fixtures/fail ./evals/run-eval.sh "$slug"; then
+    echo "Expected failing fixture to fail: $slug"
+    exit 1
+  fi
+done
+
+echo "v3 eval suite regression checks passed"
