@@ -10,8 +10,8 @@
   "repository": "https://github.com/StayerYao/PM-Solution-Design-Skills",
   "license": "MIT",
   "keywords": [
-    "PRD material",
-    "product",
+    "PRD",
+    "product design",
     "requirements",
     "prototype",
     "skills"
@@ -19,7 +19,7 @@
   "skills": "./skills/",
   "interface": {
     "displayName": "PM Solution Design",
-    "shortDescription": "Product design material and HTML prototype assistant",
+    "shortDescription": "Product material and HTML prototype assistant for PMs",
     "longDescription": "Use pm-solution-design 3.0.0 to clarify product ideas, prepare product design material, create user flows, produce HTML prototypes, and keep product outputs within PM-owned boundaries.",
     "developerName": "Stayer",
     "category": "Productivity",

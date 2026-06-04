@@ -81,7 +81,7 @@ Claude Code 推荐通过 Stayer Marketplace 安装；其他平台使用常规 `g
 /plugin install pm-solution-design@stayer-marketplace
 ```
 
-安装后使用 `/pm-solution-design:pm-solution-design`，或输入 PRD、需求文档、产品方案、功能规划等关键词触发。
+安装后使用 `/pm-solution-design:pm-solution-design`，或输入 PRD 素材、产品设计、需求澄清、用户流程、HTML 原型、方案讨论稿等关键词触发。
 
 本地验证或临时使用时，也可以直接通过 `--plugin-dir` 加载当前仓库：
 
