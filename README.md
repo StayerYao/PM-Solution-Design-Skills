@@ -1,91 +1,63 @@
 # PM Solution Design Skills
 
-> 把模糊需求推进成可评审、可执行的 PRD / 方案 Brief。
+> 帮助产品经理把模糊需求整理成产品设计素材：功能定义、用户流程、页面原型、状态边界、验收口径和团队沟通说明。
 
-[![version](https://img.shields.io/badge/version-2.0.1-2f6feb)](./CHANGELOG.md)
+[![version](https://img.shields.io/badge/version-3.0.0-2f6feb)](./CHANGELOG.md)
 [![license](https://img.shields.io/badge/license-MIT-green)](./LICENSE)
 [![platforms](https://img.shields.io/badge/platforms-Claude%20Code%20%7C%20Codex%20%7C%20Cursor%20%7C%20Gemini%20CLI-6f42c1)](#支持平台)
 
-`pm-solution-design` 是面向产品方案和 PRD 写作的 Skill。它不是一个“模板填空器”，而是一套带流程、门禁和输出契约的方案设计工作流：先把问题讲清楚，再让方案站得住，最后交付能被评审和继续推进的文档。
+`pm-solution-design` 是面向产品经理的产品设计素材助手。它帮助 PM 澄清需求、定义功能、梳理用户流程、生成 HTML 原型，并整理可用于团队沟通的产品素材。
 
-它不抢工程师的活：接口、数据模型、伪代码、具体人天和纯代码实现不在输出范围内。
+它不是正式 PRD 成品生成器，也不是研发方案设计器。接口、数据模型、表结构、伪代码、技术选型、具体人天和研发实现方案不在输出范围内。
 
 ## 能力地图
 
 | 能力 | 它解决什么 |
 |---|---|
-| Flow Engine | 用 S0-S8 状态机推进需求澄清、方案生成和质量复核。 |
-| G1-G4 Gates | 守住问题定义、方案成立、执行契约和评审就绪四条质量线。 |
-| Output Contracts | 区分完整 PRD、方案 Brief 和快速草稿，避免输出形态混乱。 |
-| PM Practices | 覆盖取舍、灵感碰撞、场景泛化、业务规则设计、五态覆盖和执行基线。 |
+| Natural Product Conversation | 用自然产品对话澄清目标、用户、边界和关键问题。 |
+| Product Material Output | 输出产品设计素材、方案讨论稿或快速草稿。 |
+| HTML Prototype | 生成单文件 HTML 原型，表达流程关系、页面结构、关键交互和状态反馈。 |
+| Product Quality Check | 内部检查目标、边界、流程、状态、验收口径和待确认项。 |
+| Boundary Language | 保持产品语言，避免替研发设计实现方案。 |
 
 ## 适用场景
 
-- 写 PRD、需求文档、产品方案。
-- 澄清一句话需求、老板想法或还没成形的功能点。
-- 规划新功能，并明确边界、状态、异常和验收标准。
-- 做方案取舍，让 trade-off 可以解释、可以复盘。
-- 梳理复杂规则，例如权限、边界品类、异步等待态、不可逆操作和错误下一步。
+- 澄清模糊需求、老板想法或还没成形的功能点。
+- 准备 PRD 素材，而不是直接生成正式成品文档。
+- 梳理用户流程、页面预期、状态异常和验收口径。
+- 输出 HTML 原型，降低 PM 与研发、设计、测试的沟通成本。
+- 做方案讨论，明确取舍、风险和待确认项。
 
-## 工作流一览
+## 输出形态
 
-```text
-需求输入
-→ S0 Intake
-→ S1 Complexity Check
-→ S2 Mode Selection
-→ G1 Problem Definition
-→ S3 Output Scope Selection
-→ S4 Ideation
-→ S5 Refinement
-→ G2 Solution Validity
-→ G3 Execution Contract
-→ G4 Review Readiness
-→ S6 Output Assembly
-→ S7 Quality Review
-→ S8 Final Report
-```
-
-四个门禁会决定文档能不能继续向后推进：
-
-- G1 问题定义：为什么做，边界是什么，成功如何判断。
-- G2 方案成立：核心流程、状态、五态覆盖、边界品类、业务规则设计、异常、权限、场景泛化是否成立。
-- G3 执行契约：用户故事、界面交互、异步等待态、不可逆确认机制、错误下一步、验收标准、测试场景是否可执行。
-- G4 交付可评审：输出是否能被评审、交接、继续推进。
+| 输出形态 | 适用场景 |
+|---|---|
+| 产品设计素材 | 需求方向基本明确，PM 准备整理正式 PRD 或和团队对齐。 |
+| 方案讨论稿 | 需求仍在早期，需要先讨论方向、流程和取舍。 |
+| 快速草稿 | 信息不足，或用户要求先快速整理一版。 |
 
 ## 项目结构
 
 ```text
 skills/pm-solution-design/
   SKILL.md
-  prd-template.md
-  example-prd.md
   references/
-    flow.md
-    loading.md
-    gates.md
-    output-scope.md
-    prd-contract.md
-    brief-contract.md
-    quality-review.md
-    practices/
-      ideation.md
-      refinement.md
-      trade-offs.md
-      scenario-generalization.md
-      business-rule-design.md
-      state-coverage.md
-      execution-baseline.md
+    conversation.md
+    output.md
+    quality.md
+    html-prototype.md
+  examples/
+    product-material.md
 ```
 
 核心文件分工：
 
-- `SKILL.md`：启动器和守门员。
-- `flow.md`：流程引擎和状态机。
-- `gates.md`：G1-G4 的准入、准出和失败处理。
-- `output-scope.md`：询问用户 PRD 包含或不包含哪些内容。
-- `prd-contract.md` / `brief-contract.md`：输出内容契约。
-- `practices/*`：灵感、精致打磨、取舍、场景泛化、业务规则设计、五态覆盖、执行基线。
+- `SKILL.md`：入口、适用场景、加载规则和硬边界。
+- `conversation.md`：自然产品对话方式。
+- `output.md`：三种输出形态和默认结构。
+- `quality.md`：内部质量检查和技术边界。
+- `html-prototype.md`：HTML 原型规则。
+- `examples/product-material.md`：产品设计素材示例。
 
 ## 支持平台
 

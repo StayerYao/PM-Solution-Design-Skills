@@ -1,7 +1,7 @@
 {
   "name": "pm-solution-design",
-  "version": "2.0.1",
-  "description": "Use when starting a product initiative, writing or reviewing a PRD, clarifying ambiguous requirements, planning a feature, or comparing product trade-offs.",
+  "version": "3.0.0",
+  "description": "Product design material assistant for PMs: clarify product ideas, design user flows, create HTML prototypes, and prepare team communication material.",
   "author": {
     "name": "Stayer",
     "url": "https://github.com/StayerYao"
@@ -10,17 +10,17 @@
   "repository": "https://github.com/StayerYao/PM-Solution-Design-Skills",
   "license": "MIT",
   "keywords": [
-    "PRD",
+    "PRD material",
     "product",
     "requirements",
-    "brainstorming",
-    "workflow"
+    "prototype",
+    "skills"
   ],
   "skills": "./skills/",
   "interface": {
     "displayName": "PM Solution Design",
-    "shortDescription": "PRD and product solution design driven by a flow engine",
-    "longDescription": "Use pm-solution-design 2.0.1 to clarify product problems, choose output scope, pass G1-G4 gates, and produce a PRD, solution brief, or explicit draft without leaking API, data model, or estimate details.",
+    "shortDescription": "Product design material and HTML prototype assistant",
+    "longDescription": "Use pm-solution-design 3.0.0 to clarify product ideas, prepare product design material, create user flows, produce HTML prototypes, and keep product outputs within PM-owned boundaries.",
     "developerName": "Stayer",
     "category": "Productivity",
     "capabilities": [
@@ -28,8 +28,8 @@
       "Read"
     ],
     "defaultPrompt": [
-      "我需要写一个 PRD",
-      "帮我梳理这个需求"
+      "帮我整理 PRD 素材",
+      "帮我梳理这个需求并给 HTML 原型"
     ]
   }
 }
