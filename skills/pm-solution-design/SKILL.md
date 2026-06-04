@@ -48,7 +48,7 @@ description: Use when clarifying product ideas, shaping feature concepts, prepar
 4. 根据用户意图自然选择输出形态：产品设计素材 / 方案讨论稿 / 快速草稿。
 5. 涉及页面、流程或交互时，默认输出单文件 HTML 原型。
 6. 输出前按 `references/quality.md` 做内部检查。
-7. 最终只给自然语言摘要、待确认项和素材使用建议。
+7. 输出完整内容后，用自然语言补充素材用途、待确认项和使用建议。
 
 ## 核心原则
 
