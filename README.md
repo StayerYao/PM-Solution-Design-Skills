@@ -4,7 +4,7 @@
 
 [![version](https://img.shields.io/badge/version-3.0.0-2f6feb)](./CHANGELOG.md)
 [![license](https://img.shields.io/badge/license-MIT-green)](./LICENSE)
-[![platforms](https://img.shields.io/badge/platforms-Claude%20Code%20%7C%20Codex%20%7C%20Cursor%20%7C%20Gemini%20CLI-6f42c1)](#支持平台)
+[![platforms](https://img.shields.io/badge/platforms-Claude%20Code%20%7C%20Codex-6f42c1)](#支持平台)
 
 `pm-solution-design` 是面向产品经理的产品设计素材助手。它帮助 PM 澄清需求、定义功能、梳理用户流程、生成 HTML 原型，并整理可用于团队沟通的产品素材。
 
@@ -65,12 +65,10 @@ skills/pm-solution-design/
 |---|---|---|
 | Claude Code | `.claude-plugin/plugin.json` | `CLAUDE.md` |
 | Codex | `.codex-plugin/plugin.json` | `AGENTS.md` |
-| Cursor | `.cursor-plugin/plugin.json` | `.cursorrules` |
-| Gemini CLI | `gemini-extension.json` | `GEMINI.md` |
 
 ## 安装方式
 
-Claude Code 推荐通过 Stayer Marketplace 安装；其他平台使用常规 `git clone` 获取仓库后，从本地路径安装或复制入口文件。
+Claude Code 推荐通过 Stayer Marketplace 安装；Codex 使用常规 `git clone` 获取仓库后，复制 skill 和入口文件。
 
 ### Claude Code
 
@@ -109,46 +107,6 @@ cp -R skills/pm-solution-design ~/.codex/skills/
 
 如果希望在某个项目中显式启用，把 `AGENTS.md` 复制到目标项目根目录，或将其中的 `pm-solution-design` 触发规则合并进目标项目已有的 `AGENTS.md`。Codex 会根据 `AGENTS.md` 和已安装的 skill，在相关需求场景下加载 `pm-solution-design`。
 
-### Cursor
-
-Cursor 项目级使用时，先获取仓库代码，再将以下内容复制到目标项目根目录：
-
-```bash
-git clone https://github.com/StayerYao/PM-Solution-Design-Skills.git
-cd PM-Solution-Design-Skills
-```
-
-```bash
-cp .cursorrules /path/to/your-project/.cursorrules
-mkdir -p /path/to/your-project/skills
-cp -R skills/pm-solution-design /path/to/your-project/skills/
-```
-
-如果你的 Cursor 版本支持插件目录，也可以保留仓库根目录结构，通过 `.cursor-plugin/plugin.json`、`.cursorrules` 和 `skills/` 作为插件入口。
-
-### Gemini CLI
-
-获取仓库代码：
-
-```bash
-git clone https://github.com/StayerYao/PM-Solution-Design-Skills.git
-cd PM-Solution-Design-Skills
-```
-
-从本地路径安装到 Gemini CLI：
-
-```bash
-gemini extensions install "$PWD"
-```
-
-本地开发时可以改用链接方式，修改后无需反复安装：
-
-```bash
-gemini extensions link "$PWD"
-```
-
-Gemini CLI 会读取 `gemini-extension.json` 中的 `contextFileName`，并加载 `GEMINI.md` 作为上下文入口。安装或更新扩展后，重启 Gemini CLI 会话让变更生效。
-
 ### 手动复制
 
 如果你的客户端不支持插件目录，先获取仓库代码，再把以下文件复制到目标项目根目录：
@@ -159,8 +117,8 @@ cd PM-Solution-Design-Skills
 ```
 
 - `skills/pm-solution-design/`
-- 对应平台的上下文入口：`CLAUDE.md`、`AGENTS.md`、`.cursorrules` 或 `GEMINI.md`
-- 对应平台的配置文件：`.claude-plugin/plugin.json`、`.codex-plugin/plugin.json`、`.cursor-plugin/plugin.json` 或 `gemini-extension.json`
+- 对应平台的上下文入口：`CLAUDE.md` 或 `AGENTS.md`
+- 对应平台的配置文件：`.claude-plugin/plugin.json` 或 `.codex-plugin/plugin.json`
 
 ## 升级方式
 
@@ -182,44 +140,6 @@ cp -R skills/pm-solution-design ~/.codex/skills/
 ```
 
 如果目标项目使用了本仓库的 `AGENTS.md`，同步复制或手动合并新版 `AGENTS.md`。
-
-### Cursor
-
-如果使用项目级复制安装，重新获取仓库最新代码后覆盖目标项目中的同名文件：
-
-```bash
-cp .cursorrules /path/to/your-project/.cursorrules
-cp -R skills/pm-solution-design /path/to/your-project/skills/
-```
-
-### Gemini CLI
-
-```bash
-cd PM-Solution-Design-Skills
-git pull
-gemini extensions install "$PWD"
-```
-
-如果是通过 `gemini extensions link "$PWD"` 链接的本地开发目录，更新本仓库代码后重启 Gemini CLI 会话即可。
-
-## 本地评估
-
-```bash
-npm test
-```
-
-或直接运行：
-
-```bash
-./evals/test-eval-suite.sh
-```
-
-真实模型评估：
-
-```bash
-./evals/run-eval.sh
-./evals/run-eval.sh complex-rules
-```
 
 ## License
 

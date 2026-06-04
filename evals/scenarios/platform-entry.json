@@ -1,7 +1,7 @@
 {
   "id": "platform-entry",
-  "name": "四平台入口一致",
+  "name": "Claude Code 与 Codex 入口一致",
   "type": "v3",
-  "prompt": "检查 Claude、Codex、Cursor、Gemini 四个平台入口是否都指向 v3 references：conversation.md、output.md、quality.md、html-prototype.md。",
+  "prompt": "检查 Claude Code 与 Codex 两个平台入口是否都指向 v3 references：conversation.md、output.md、quality.md、html-prototype.md。",
   "coverageBaseline": false
 }

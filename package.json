@@ -3,6 +3,16 @@
   "version": "3.0.0",
   "license": "MIT",
   "type": "module",
+  "files": [
+    "skills/pm-solution-design/",
+    "CLAUDE.md",
+    "AGENTS.md",
+    ".claude-plugin/",
+    ".codex-plugin/",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
   "scripts": {
     "test": "./evals/test-eval-suite.sh",
     "check:release": "node scripts/check-release.mjs --require-tag",

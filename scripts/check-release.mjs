@@ -8,8 +8,6 @@ const jsonFiles = [
   'package.json',
   '.claude-plugin/plugin.json',
   '.codex-plugin/plugin.json',
-  '.cursor-plugin/plugin.json',
-  'gemini-extension.json',
 ];
 
 const errors = [];
@@ -40,6 +38,40 @@ if (!version) {
 
 if (packageJson?.license !== 'MIT') {
   errors.push(`package.json license=${packageJson?.license ?? '<missing>'}，应为 MIT`);
+}
+
+const expectedPublishFiles = [
+  'skills/pm-solution-design/',
+  'CLAUDE.md',
+  'AGENTS.md',
+  '.claude-plugin/',
+  '.codex-plugin/',
+  'README.md',
+  'CHANGELOG.md',
+  'LICENSE',
+];
+
+const actualPublishFiles = packageJson?.files;
+if (!Array.isArray(actualPublishFiles)) {
+  errors.push('package.json 缺少 files 发布白名单');
+} else {
+  for (const path of expectedPublishFiles) {
+    if (!actualPublishFiles.includes(path)) {
+      errors.push(`package.json files 缺少 ${path}`);
+    }
+  }
+
+  for (const path of actualPublishFiles) {
+    if (path.startsWith('evals') || path.startsWith('scripts')) {
+      errors.push(`package.json files 不应发布内部目录：${path}`);
+    }
+  }
+}
+
+for (const path of ['.cursor-plugin/plugin.json', 'gemini-extension.json', '.cursorrules', 'GEMINI.md']) {
+  if (existsSync(path)) {
+    errors.push(`不应保留已停止发布的平台入口：${path}`);
+  }
 }
 
 for (const path of jsonFiles.slice(1)) {

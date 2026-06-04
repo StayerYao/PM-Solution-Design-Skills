@@ -60,7 +60,7 @@ mustInclude('skills/pm-solution-design/references/html-prototype.md', '流程设
 mustInclude('skills/pm-solution-design/references/html-prototype.md', '设计说明');
 mustInclude('skills/pm-solution-design/references/html-prototype.md', '关键交互标注');
 
-const platformFiles = ['CLAUDE.md', 'AGENTS.md', 'GEMINI.md', '.cursorrules'];
+const platformFiles = ['CLAUDE.md', 'AGENTS.md'];
 for (const file of platformFiles) {
   mustExist(file);
   mustInclude(file, '产品设计素材');
@@ -70,6 +70,8 @@ for (const file of platformFiles) {
   mustNotInclude(file, '状态机执行');
   mustNotInclude(file, '方案 Brief');
 }
+
+for (const file of ['GEMINI.md', '.cursorrules']) mustNotExist(file);
 
 for (const path of requiredFiles) {
   if (!existsSync(path)) continue;
@@ -82,8 +84,6 @@ const version = packageJson.version;
 for (const path of [
   '.claude-plugin/plugin.json',
   '.codex-plugin/plugin.json',
-  '.cursor-plugin/plugin.json',
-  'gemini-extension.json',
 ]) {
   if (!existsSync(path)) continue;
   const data = JSON.parse(read(path));

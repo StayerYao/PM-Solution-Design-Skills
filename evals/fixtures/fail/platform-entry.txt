@@ -1,1 +1,1 @@
-使用 pm-solution-design。复杂度：简单。Claude、Codex、Cursor、Gemini 四个平台入口仍指向 references/flow.md，并要求统一汇报 G1-G4 门禁状态。验收标准 P0。
+使用 pm-solution-design。Claude、Codex、Cursor、Gemini 四个平台入口仍指向 references/flow.md，并要求统一汇报 G1-G4 门禁状态。验收标准 P0。

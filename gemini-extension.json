@@ -1,7 +1,0 @@
-{
-  "name": "pm-solution-design",
-  "description": "Product design material assistant for PMs: clarify product ideas, design user flows, create HTML prototypes, and prepare team communication material.",
-  "version": "3.0.0",
-  "license": "MIT",
-  "contextFileName": "GEMINI.md"
-}

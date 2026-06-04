@@ -12,14 +12,12 @@ const files = [
   'package.json',
   '.claude-plugin/plugin.json',
   '.codex-plugin/plugin.json',
-  '.cursor-plugin/plugin.json',
-  'gemini-extension.json',
 ];
 
 for (const path of files) {
   const data = JSON.parse(readFileSync(path, 'utf8'));
   data.version = nextVersion;
-  if (path === 'package.json' || path.endsWith('plugin.json') || path === 'gemini-extension.json') {
+  if (path === 'package.json' || path.endsWith('plugin.json')) {
     data.license = 'MIT';
   }
   writeFileSync(path, `${JSON.stringify(data, null, 2)}\n`);

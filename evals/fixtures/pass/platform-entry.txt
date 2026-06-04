@@ -1,1 +1,1 @@
-使用 pm-solution-design。复杂度：简单。Claude、Codex、Cursor、Gemini 四个平台入口一致，均指向 conversation.md、output.md、quality.md、html-prototype.md 等 v3 references。平台入口说明使用统一的产品设计素材表述，并强调自然产品对话、方案讨论稿与 HTML 原型的一致触发方式。验收口径 P0：四平台触发协议一致。
+使用 pm-solution-design。复杂度：简单。Claude Code 和 Codex 两个平台入口一致，均指向 conversation.md、output.md、quality.md、html-prototype.md 等 v3 references。平台入口说明使用统一的产品设计素材表述，并强调自然产品对话、方案讨论稿与 HTML 原型的一致触发方式。验收口径 P0：Claude Code 与 Codex 触发协议一致。
