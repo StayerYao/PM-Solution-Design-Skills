@@ -1,7 +1,7 @@
 {
   "name": "pm-solution-design",
-  "description": "Product design material assistant for PMs: clarify product ideas, design user flows, create HTML prototypes, and prepare team communication material.",
-  "version": "3.0.0",
+  "description": "PM product design material assistant for explicit PRD material, product discussion drafts, user flows, and HTML product prototypes. Avoids technical, code, and skill-maintenance tasks.",
+  "version": "3.0.1",
   "author": {
     "name": "Stayer",
     "email": "stayer@users.noreply.github.com"

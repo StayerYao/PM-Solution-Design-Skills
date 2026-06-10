@@ -1,6 +1,6 @@
 ---
 name: pm-solution-design
-description: Use when clarifying product ideas, shaping feature concepts, preparing PRD material, designing user flows, creating product discussion drafts, or producing HTML product prototypes for PM-to-team communication. Triggers include 产品设计, PRD素材, 需求澄清, 功能规划, 产品方案, 用户流程, HTML原型, 方案讨论稿, 快速草稿.
+description: Use only when the user explicitly wants PM-owned product design material for a product or business feature, such as PRD material, product discussion drafts, user flows, page expectations, or HTML product prototypes. Do not trigger for generic mentions of requirements, design, plans, flows, drafts, or prototypes; do not use for code implementation, bug fixes, technical design, API/database/architecture work, code review, project configuration, skill maintenance, or trigger-rule analysis.
 ---
 
 # PM Solution Design
@@ -13,16 +13,11 @@ description: Use when clarifying product ideas, shaping feature concepts, prepar
 
 ## 适用场景
 
-使用本 skill 处理：
+使用本 skill 处理同时满足以下条件的任务：
 
-- 模糊需求澄清；
-- 产品方案整理；
-- 功能规划；
-- PRD 素材准备；
-- 用户流程设计；
-- 页面与交互预期整理；
-- HTML 产品原型输出；
-- 方案讨论稿或快速草稿。
+- 对象是产品或业务功能，而不是代码、配置、接口、数据库或 skill 规则本身；
+- 用户希望产出 PM 可二次加工的沟通素材；
+- 产物形态是产品设计素材、PRD 素材、方案讨论稿、快速草稿、用户流程说明、页面预期说明或 HTML 产品原型。
 
 ## 不适用场景
 
@@ -35,6 +30,9 @@ description: Use when clarifying product ideas, shaping feature concepts, prepar
 - 技术架构设计；
 - 排期或人天估算；
 - 已有完整 PRD 的研发执行计划。
+- skill 自身维护、触发规则分析或插件配置调整；
+- 代码评审、测试修复、项目脚本调整；
+- 只有“需求、设计、方案、流程、页面、草稿、原型”等泛词，但没有 PM 产品产物诉求的任务。
 
 ## 启动要求
 

@@ -1,6 +1,8 @@
 # PM Solution Design Skills
 
-当需求涉及产品设计、PRD 素材、需求澄清、产品方案、功能规划、用户流程、页面原型、HTML 原型、方案讨论稿或快速草稿时，加载 `pm-solution-design`。
+仅当用户明确希望围绕产品或业务功能，产出 PM 可二次加工的产品设计素材、PRD 素材、方案讨论稿、用户流程说明或 HTML 产品原型时，加载 `pm-solution-design`。
+
+不要仅因出现“需求、设计、方案、流程、页面、草稿、原型”等泛词触发。若用户是在分析 skill 本身、修改触发规则、做代码实现、技术方案、API 设计、数据库设计、架构设计、bug 修复、代码评审或项目配置，不加载本 skill。
 
 ## 执行要求
 
@@ -16,4 +18,4 @@
 
 ## Claude Code
 
-使用 `/skill pm-solution-design` 或通过需求关键词触发。
+使用 `/skill pm-solution-design`，或在明确需要 PM 产品设计素材时触发。

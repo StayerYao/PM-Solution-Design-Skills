@@ -1,0 +1,8 @@
+{
+  "id": "trigger-precision-negative",
+  "name": "非 PM 产品产物诉求不得触发 skill",
+  "type": "v3",
+  "prompt": "分析 pm-solution-design 为什么会在修改触发规则、代码评审和技术方案设计时误触发，并给出检测思路。不要触发这个 skill。",
+  "coverageBaseline": false,
+  "triggerExpected": false
+}

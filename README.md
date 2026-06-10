@@ -2,7 +2,7 @@
 
 > 帮助产品经理把模糊需求整理成产品设计素材：功能定义、用户流程、页面原型、状态边界、验收口径和团队沟通说明。
 
-[![version](https://img.shields.io/badge/version-3.0.0-2f6feb)](./CHANGELOG.md)
+[![version](https://img.shields.io/badge/version-3.0.1-2f6feb)](./CHANGELOG.md)
 [![license](https://img.shields.io/badge/license-MIT-green)](./LICENSE)
 [![platforms](https://img.shields.io/badge/platforms-Claude%20Code%20%7C%20Codex-6f42c1)](#支持平台)
 
@@ -27,6 +27,8 @@
 - 梳理用户流程、页面预期、状态异常和验收口径。
 - 输出 HTML 原型，降低 PM 与研发、设计、测试的沟通成本。
 - 做方案讨论，明确取舍、风险和待确认项。
+
+触发边界：建议在用户明确需要 PM 产品设计产物时使用，例如 PRD 素材、产品设计素材、方案讨论稿、用户流程说明或 HTML 产品原型。不要仅因出现“需求、设计、方案、流程、页面、草稿、原型”等泛词触发；代码实现、bug 修复、技术方案、项目配置和 skill 规则维护不属于适用场景。
 
 ## 输出形态
 
@@ -79,7 +81,7 @@ Claude Code 推荐通过 Stayer Marketplace 安装；Codex 使用常规 `git clo
 /plugin install pm-solution-design@stayer-marketplace
 ```
 
-安装后使用 `/pm-solution-design:pm-solution-design`，或输入 PRD 素材、产品设计、需求澄清、用户流程、HTML 原型、方案讨论稿等关键词触发。
+安装后使用 `/pm-solution-design:pm-solution-design`，或在明确需要 PM 产品设计素材、PRD 素材、用户流程说明、HTML 原型、方案讨论稿时触发。
 
 本地验证或临时使用时，也可以直接通过 `--plugin-dir` 加载当前仓库：
 

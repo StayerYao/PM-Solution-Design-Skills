@@ -37,6 +37,7 @@ run_scenario() {
   id=$(json_get "$scenario_file" id)
   name=$(json_get "$scenario_file" name)
   prompt=$(json_get "$scenario_file" prompt)
+  export PM_EVAL_SCENARIO="$id"
   output_file="$RESULTS_DIR/${id}_output.txt"
   checks_file="$RESULTS_DIR/${id}_checks.txt"
   : > "$checks_file"

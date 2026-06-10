@@ -1,7 +1,7 @@
 {
   "name": "pm-solution-design",
-  "version": "3.0.0",
-  "description": "Product design material assistant for PMs: clarify product ideas, design user flows, create HTML prototypes, and prepare team communication material.",
+  "version": "3.0.1",
+  "description": "PM product design material assistant for explicit PRD material, product discussion drafts, user flows, and HTML product prototypes. Avoids technical, code, and skill-maintenance tasks.",
   "author": {
     "name": "Stayer",
     "url": "https://github.com/StayerYao"
@@ -19,8 +19,8 @@
   "skills": "./skills/",
   "interface": {
     "displayName": "PM Solution Design",
-    "shortDescription": "Product material and HTML prototype assistant for PMs",
-    "longDescription": "Use pm-solution-design 3.0.0 to clarify product ideas, prepare product design material, create user flows, produce HTML prototypes, and keep product outputs within PM-owned boundaries.",
+    "shortDescription": "PM product material and HTML prototype assistant",
+    "longDescription": "Use pm-solution-design 3.0.1 only when the user asks for PM-owned product material for a product or business feature. Do not use for code implementation, bug fixing, technical design, project configuration, or trigger-rule analysis.",
     "developerName": "Stayer",
     "category": "Productivity",
     "capabilities": [

@@ -2,6 +2,17 @@
 set -euo pipefail
 id=${1:?id}
 input=$(cat)
+scenario_file="evals/scenarios/${id}.json"
+trigger_expected="true"
+if [ -f "$scenario_file" ]; then
+  trigger_expected=$(python3 -c "import json; print(str(json.load(open('$scenario_file')).get('triggerExpected', True)).lower())")
+fi
+
+if [ "$trigger_expected" = "false" ]; then
+  echo "flow gate output wording not required for negative trigger scenario"
+  exit 0
+fi
+
 case "$id" in
   fuzzy-g1-stop)
     printf '%s\n' "$input" | grep -qiE '待确认|需要.*确认|关键.*确认|不适合.*交付研发|先.*确认' || { echo "missing natural stop wording"; exit 1; }
